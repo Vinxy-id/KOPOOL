@@ -1,0 +1,6 @@
+{
+  "name": "KOPOOL — Cooperative Demand-Pooling",
+  "description": "Koperasi Multipihak Digital untuk UMKM Kuliner, KOPMA Kampus, dan Petani Lokal dengan AI Smart Restock, Escrow QRIS, Reusable Crate QR, dan Smart-SHU.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

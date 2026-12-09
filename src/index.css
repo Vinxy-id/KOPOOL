@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-deep: #1F3342;
+  --color-slate-primary: #2A495E;
+  --color-slate-mid: #5A7D91;
+  --color-slate-soft: #8FAABA;
+  --color-steel-light: #C3D6E2;
+  --color-aqua-mint: #B9E4E7;
+  --color-aqua-tint: #E6F5F6;
+  --color-surface-canvas: #F4F8FB;
+  --color-surface-card: #FFFFFF;
+  --color-border-subtle: #DCE7EE;
+  --color-text-primary: #1D3546;
+  --color-text-secondary: #466175;
+  --color-text-muted: #829CAE;
+  --color-status-success-bg: #B9E4E7;
+  --color-status-success-fg: #193344;
+  --color-status-info-bg: #EDF6F8;
+  --color-quota-track: #E2ECF2;
+  --color-quota-fill-start: #3C6B82;
+  --color-quota-fill-end: #63ABB2;
+  --color-ai-border: #9AD3D8;
+  --color-shu-start: #26465B;
+  --color-shu-end: #3C6E80;
+  --color-appbar-end: #4E748B;
+  --color-surplus-kopma: #5B89A0;
+  --color-surplus-tech: #9FD4D9;
+
+  --color-light-primary: #2A495E;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-secondary: #B9E4E7;
+  --color-light-on-secondary: #193344;
+  --color-light-tertiary: #E6F5F6;
+  --color-light-on-tertiary: #1D3546;
+  --color-light-surface: #F4F8FB;
+  --color-light-on-surface: #1D3546;
+  --color-light-surface-container: #FFFFFF;
+  --color-light-on-surface-container: #1D3546;
+  --color-light-surface-container-low: #EDF6F8;
+  --color-light-on-surface-variant: #466175;
+  --color-light-outline: #DCE7EE;
+  --color-light-outline-variant: #829CAE;
+  --color-light-success: #193344;
+  --color-light-on-success: #FFFFFF;
+  --color-light-error: #B3261E;
+  --color-light-on-error: #FFFFFF;
+
+  --font-display: "Poppins", sans-serif;
+  --font-headline: "Poppins", sans-serif;
+  --font-title: "Poppins", sans-serif;
+  --font-body: "Poppins", sans-serif;
+  --font-caption: "Poppins", sans-serif;
+  --font-label: "Poppins", sans-serif;
+  --font-badge: "Poppins", sans-serif;
+
+  --radius-sm: 6px;
+  --radius-inner: 8px;
+  --radius-md: 10px;
+  --radius-card: 12px;
+  --radius-device: 20px;
+  --radius-pill: 9999px;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "Poppins", sans-serif;
+    background-color: #F4F8FB;
+    color: #1D3546;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

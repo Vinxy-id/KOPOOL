@@ -1,0 +1,299 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KOPMA Hub — KOPOOL</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3ad24404071604ed===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-deep': '#1F3342',
+        'slate-primary': '#2A495E',
+        'slate-mid': '#5A7D91',
+        'slate-soft': '#8FAABA',
+        'steel-light': '#C3D6E2',
+        'aqua-mint': '#B9E4E7',
+        'aqua-tint': '#E6F5F6',
+        'surface-canvas': '#F4F8FB',
+        'surface-card': '#FFFFFF',
+        'border-subtle': '#DCE7EE',
+        'text-primary': '#1D3546',
+        'text-secondary': '#466175',
+        'text-muted': '#829CAE',
+        'status-success-bg': '#B9E4E7',
+        'status-success-fg': '#193344',
+        'status-info-bg': '#EDF6F8',
+        'quota-track': '#E2ECF2',
+        'quota-fill-start': '#3C6B82',
+        'quota-fill-end': '#63ABB2',
+        'ai-border': '#9AD3D8',
+        'shu-start': '#26465B',
+        'shu-end': '#3C6E80',
+        'appbar-end': '#4E748B',
+        'surplus-kopma': '#5B89A0',
+        'surplus-tech': '#9FD4D9',
+        'light-primary': '#2A495E',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#B9E4E7',
+        'light-on-secondary': '#193344',
+        'light-tertiary': '#E6F5F6',
+        'light-on-tertiary': '#1D3546',
+        'light-surface': '#F4F8FB',
+        'light-on-surface': '#1D3546',
+        'light-surface-container': '#FFFFFF',
+        'light-on-surface-container': '#1D3546',
+        'light-surface-container-low': '#EDF6F8',
+        'light-on-surface-variant': '#466175',
+        'light-outline': '#DCE7EE',
+        'light-outline-variant': '#829CAE',
+        'light-success': '#193344',
+        'light-on-success': '#FFFFFF',
+        'light-error': '#B3261E',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'inner': '8px',
+        'md': '10px',
+        'card': '12px',
+        'lg': '12px',
+        'device': '20px',
+        'full': '9999px',
+        'pill': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'caption': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'badge': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-kpi': ['26px', { lineHeight: '1.15', fontWeight: '800' }],
+        'headline-lg': ['26px', { lineHeight: '1.15', fontWeight: '800' }],
+        'screen-title': ['18px', { lineHeight: '1.2', fontWeight: '800' }],
+        'headline-md': ['18px', { lineHeight: '1.2', fontWeight: '800' }],
+        'section-title': ['14px', { lineHeight: '1.3', fontWeight: '700' }],
+        'title-lg': ['14px', { lineHeight: '1.3', fontWeight: '700' }],
+        'card-title': ['13px', { lineHeight: '1.3', fontWeight: '700' }],
+        'title-md': ['13px', { lineHeight: '1.3', fontWeight: '700' }],
+        'body-md': ['12px', { lineHeight: '1.4', fontWeight: '500' }],
+        'body-sm': ['11px', { lineHeight: '1.3', fontWeight: '500' }],
+        'caption': ['11px', { lineHeight: '1.3', fontWeight: '500' }],
+        'label-lg': ['12px', { lineHeight: '1.2', fontWeight: '700' }],
+        'label-md': ['11px', { lineHeight: '1.2', fontWeight: '700' }],
+        'label-sm': ['10px', { lineHeight: '1.1', fontWeight: '700' }],
+        'badge': ['10px', { lineHeight: '1.1', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col relative pb-24">
+
+    <!-- Header App Bar -->
+    <header class="bg-gradient-to-r from-slate-primary to-appbar-end text-light-on-primary px-lg pt-lg pb-lg shadow-sm">
+      <div class="flex items-center justify-between gap-sm">
+        <div class="flex items-center gap-md">
+          <div class="w-9 h-9 rounded-inner bg-navy-deep flex items-center justify-center shrink-0 text-aqua-mint">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"></path><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"></path><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"></path><path d="M10 6h4"></path><path d="M10 10h4"></path><path d="M10 14h4"></path><path d="M10 18h4"></path>
+            </svg>
+          </div>
+          <div>
+            <h1 class="font-headline text-screen-title leading-none" data-design-text-token="screen-title">KOPMA Hub</h1>
+            <p class="font-body text-caption text-aqua-mint mt-xs" data-design-text-token="caption">Distribusi &amp; Reusable Crate QR</p>
+          </div>
+        </div>
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-sm py-xs rounded-pill bg-light-secondary text-light-on-secondary font-badge text-badge tabular-nums shrink-0">
+          <span data-design-text-token="badge">06.30 WIB</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-lg pt-lg flex flex-col gap-md">
+
+      <!-- KPI Dua Kolom -->
+      <section aria-label="Ringkasan Batch Pengantaran Pagi" class="grid grid-cols-2 gap-md items-stretch">
+        <article class="bg-light-surface-container border border-light-outline rounded-card p-lg shadow-sm flex flex-col justify-between gap-xs h-full">
+          <span class="font-caption text-caption text-light-on-surface-variant" data-design-text-token="caption">Batch Ring-1</span>
+          <p class="font-display text-display-kpi text-navy-deep tabular-nums" data-design-text-token="display-kpi">50 UMKM</p>
+        </article>
+
+        <article class="bg-light-surface-container border border-light-outline rounded-card p-lg shadow-sm flex flex-col justify-between gap-xs h-full">
+          <span class="font-caption text-caption text-light-on-surface-variant" data-design-text-token="caption">Terkirim On-Time</span>
+          <p class="font-display text-display-kpi text-navy-deep tabular-nums" data-design-text-token="display-kpi">94%</p>
+        </article>
+      </section>
+
+      <!-- Kartu Loop Reusable Crate QR -->
+      <section aria-label="Loop Reusable Crate QR">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container border border-light-outline rounded-card p-lg shadow-sm flex flex-col gap-md">
+          <header class="flex items-center justify-between gap-sm">
+            <div>
+              <h2 class="font-title text-section-title text-light-on-surface-container" data-design-text-token="section-title">Loop Reusable Crate QR</h2>
+              <p class="font-caption text-caption text-light-on-surface-variant" data-design-text-token="caption">Serah-terima &amp; retur wadah pagi</p>
+            </div>
+            <span class="font-label text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">96% Retur</span>
+          </header>
+
+          <div class="flex flex-col gap-sm">
+            <!-- Row 1 -->
+            <div class="bg-light-surface border border-light-outline rounded-inner p-sm flex items-center justify-between gap-sm">
+              <div class="flex items-center gap-sm">
+                <div class="w-7 h-7 rounded-sm bg-light-primary text-aqua-mint flex items-center justify-center shrink-0">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="5" height="5" x="3" y="3" rx="1"></rect><rect width="5" height="5" x="16" y="3" rx="1"></rect><rect width="5" height="5" x="3" y="16" rx="1"></rect><path d="M21 16h-3a2 2 0 0 0-2 2v3"></path><path d="M12 7v3a2 2 0 0 1-2 2H7"></path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-title text-card-title text-light-on-surface tabular-nums" data-design-text-token="card-title">#CR-042 • Kantin</p>
+                  <p class="font-caption text-caption text-light-on-surface-variant" data-design-text-token="caption">2 crate kosong retur</p>
+                </div>
+              </div>
+              <span class="inline-flex items-center px-sm py-xs rounded-pill bg-status-success-bg text-status-success-fg font-badge text-badge shrink-0" data-design-text-token="badge">OK</span>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="bg-light-surface border border-light-outline rounded-inner p-sm flex items-center justify-between gap-sm">
+              <div class="flex items-center gap-sm">
+                <div class="w-7 h-7 rounded-sm bg-light-primary text-aqua-mint flex items-center justify-center shrink-0">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="5" height="5" x="3" y="3" rx="1"></rect><rect width="5" height="5" x="16" y="3" rx="1"></rect><rect width="5" height="5" x="3" y="16" rx="1"></rect><path d="M21 16h-3a2 2 0 0 0-2 2v3"></path><path d="M12 7v3a2 2 0 0 1-2 2H7"></path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-title text-card-title text-light-on-surface tabular-nums" data-design-text-token="card-title">#CR-088 • Bu Sari</p>
+                  <p class="font-caption text-caption text-light-on-surface-variant" data-design-text-token="caption">1 crate kosong retur</p>
+                </div>
+              </div>
+              <span class="inline-flex items-center px-sm py-xs rounded-pill bg-status-success-bg text-status-success-fg font-badge text-badge shrink-0" data-design-text-token="badge">OK</span>
+            </div>
+
+            <!-- Row 3 -->
+            <div class="bg-light-surface border border-light-outline rounded-inner p-sm flex items-center justify-between gap-sm">
+              <div class="flex items-center gap-sm">
+                <div class="w-7 h-7 rounded-sm bg-light-primary text-aqua-mint flex items-center justify-center shrink-0">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="5" height="5" x="3" y="3" rx="1"></rect><rect width="5" height="5" x="16" y="3" rx="1"></rect><rect width="5" height="5" x="3" y="16" rx="1"></rect><path d="M21 16h-3a2 2 0 0 0-2 2v3"></path><path d="M12 7v3a2 2 0 0 1-2 2H7"></path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-title text-card-title text-light-on-surface tabular-nums" data-design-text-token="card-title">#CR-104 • Kedai Kopi</p>
+                  <p class="font-caption text-caption text-light-on-surface-variant" data-design-text-token="caption">Dalam pengantaran rute 2</p>
+                </div>
+              </div>
+              <span class="inline-flex items-center px-sm py-xs rounded-pill bg-status-info-bg text-light-on-surface font-badge text-badge shrink-0" data-design-text-token="badge">OTW</span>
+            </div>
+          </div>
+
+          <footer class="pt-xs">
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="triggerScanToast()" class="w-full min-h-[44px] px-lg py-sm bg-light-primary text-light-on-primary rounded-sm font-label text-label-lg inline-flex items-center justify-center gap-sm hover:bg-navy-deep transition-colors duration-state-change">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="5" height="5" x="3" y="3" rx="1"></rect><rect width="5" height="5" x="16" y="3" rx="1"></rect><rect width="5" height="5" x="3" y="16" rx="1"></rect><path d="M21 16h-3a2 2 0 0 0-2 2v3"></path><path d="M21 21v.01"></path><path d="M12 7v3a2 2 0 0 1-2 2H7"></path><path d="M3 12h.01"></path><path d="M12 3h.01"></path><path d="M12 16v.01"></path><path d="M16 12h1"></path><path d="M21 12v.01"></path><path d="M12 21v-1"></path>
+              </svg>
+              <span data-design-text-token="label-lg">Scan QR Crate</span>
+            </button>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Bar Dampak Sirkular -->
+      <section aria-label="Dampak Sirkular Tanpa Plastik">
+        <div class="bg-light-primary text-light-on-primary rounded-card p-lg flex items-center gap-md shadow-sm">
+          <div class="w-10 h-10 rounded-inner bg-navy-deep text-light-secondary flex items-center justify-center shrink-0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5"></path><path d="M11 19h8.203a1.83 1.83 0 0 0 1.556-.89 1.784 1.784 0 0 0 0-1.775l-1.226-2.12"></path><path d="m14 16-3 3 3 3"></path><path d="M8.293 13.596 7.196 9.5 3.1 10.598"></path><path d="m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.784 1.784 0 0 1 1.546.888l3.943 6.843"></path><path d="m13.378 9.633 4.096 1.098 1.097-4.096"></path>
+            </svg>
+          </div>
+          <p class="font-body text-body-md text-light-on-primary text-pretty tabular-nums" data-design-text-token="body-md">
+            <strong class="font-label text-label-lg text-light-secondary">1.420 kantong plastik</strong> &amp; <strong class="font-label text-label-lg text-light-secondary">185 kg</strong> sampah kemasan dihindari bulan ini.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Toast Scan Feedback -->
+    <div id="scan-toast" class="hidden fixed bottom-20 left-1/2 -translate-x-1/2 w-[358px] bg-navy-deep text-light-on-primary px-lg py-md rounded-inner shadow-lg z-50 flex items-center justify-between gap-sm">
+      <span class="font-body text-body-md tabular-nums" data-design-text-token="body-md">Crate #CR-104 diterima • +10 pts Sirkular</span>
+      <button type="button" onclick="document.getElementById(&#39;scan-toast&#39;).classList.add(&#39;hidden&#39;)" class="font-label text-label-md text-aqua-mint">Tutup</button>
+    </div>
+
+    <!-- Bottom Navigation Bar (4 Tab) -->
+    <nav aria-label="Navigasi Utama" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-light-surface-container border-t border-light-outline z-40">
+      <ul class="grid grid-cols-4 h-16 items-center">
+        <li>
+          <a href="../beranda-umkm/BerandaUmkm.html" class="min-h-[44px] flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"></path><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"></path><path d="M2 7h20"></path><path d="M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7"></path>
+            </svg>
+            <span class="font-badge text-badge" data-design-text-token="badge">Pool</span>
+          </a>
+        </li>
+        <li>
+          <a href="../smart-shu/SmartShu.html" class="min-h-[44px] flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path>
+            </svg>
+            <span class="font-badge text-badge" data-design-text-token="badge">SHU</span>
+          </a>
+        </li>
+        <li>
+          <a href="../kopma-hub/KopmaHub.html" aria-current="page" class="min-h-[44px] flex flex-col items-center justify-center gap-xs text-light-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="5" height="5" x="3" y="3" rx="1"></rect><rect width="5" height="5" x="16" y="3" rx="1"></rect><rect width="5" height="5" x="3" y="16" rx="1"></rect><path d="M21 16h-3a2 2 0 0 0-2 2v3"></path><path d="M21 21v.01"></path><path d="M12 7v3a2 2 0 0 1-2 2H7"></path><path d="M3 12h.01"></path><path d="M12 3h.01"></path><path d="M12 16v.01"></path><path d="M16 12h1"></path><path d="M21 12v.01"></path><path d="M12 21v-1"></path>
+            </svg>
+            <span class="font-badge text-badge" data-design-text-token="badge">Crate</span>
+          </a>
+        </li>
+        <li>
+          <a href="../profil/Profil.html" class="min-h-[44px] flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span class="font-badge text-badge" data-design-text-token="badge">Profil</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <script>
+    function triggerScanToast() {
+      document.getElementById('scan-toast').classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>

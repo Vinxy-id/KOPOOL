@@ -1,0 +1,315 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart-SHU — KOPOOL</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3ad24404071604ed===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-deep': '#1F3342',
+        'slate-primary': '#2A495E',
+        'slate-mid': '#5A7D91',
+        'slate-soft': '#8FAABA',
+        'steel-light': '#C3D6E2',
+        'aqua-mint': '#B9E4E7',
+        'aqua-tint': '#E6F5F6',
+        'surface-canvas': '#F4F8FB',
+        'surface-card': '#FFFFFF',
+        'border-subtle': '#DCE7EE',
+        'text-primary': '#1D3546',
+        'text-secondary': '#466175',
+        'text-muted': '#829CAE',
+        'status-success-bg': '#B9E4E7',
+        'status-success-fg': '#193344',
+        'status-info-bg': '#EDF6F8',
+        'quota-track': '#E2ECF2',
+        'quota-fill-start': '#3C6B82',
+        'quota-fill-end': '#63ABB2',
+        'ai-border': '#9AD3D8',
+        'shu-start': '#26465B',
+        'shu-end': '#3C6E80',
+        'appbar-end': '#4E748B',
+        'surplus-kopma': '#5B89A0',
+        'surplus-tech': '#9FD4D9',
+        'light-primary': '#2A495E',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#B9E4E7',
+        'light-on-secondary': '#193344',
+        'light-tertiary': '#E6F5F6',
+        'light-on-tertiary': '#1D3546',
+        'light-surface': '#F4F8FB',
+        'light-on-surface': '#1D3546',
+        'light-surface-container': '#FFFFFF',
+        'light-on-surface-container': '#1D3546',
+        'light-surface-container-low': '#EDF6F8',
+        'light-on-surface-variant': '#466175',
+        'light-outline': '#DCE7EE',
+        'light-outline-variant': '#829CAE',
+        'light-success': '#193344',
+        'light-on-success': '#FFFFFF',
+        'light-error': '#B3261E',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'inner': '8px',
+        'md': '10px',
+        'card': '12px',
+        'lg': '12px',
+        'device': '20px',
+        'full': '9999px',
+        'pill': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'caption': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'badge': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-kpi': ['26px', { lineHeight: '1.15', fontWeight: '800' }],
+        'headline-lg': ['26px', { lineHeight: '1.15', fontWeight: '800' }],
+        'screen-title': ['18px', { lineHeight: '1.2', fontWeight: '800' }],
+        'headline-md': ['18px', { lineHeight: '1.2', fontWeight: '800' }],
+        'section-title': ['14px', { lineHeight: '1.3', fontWeight: '700' }],
+        'title-lg': ['14px', { lineHeight: '1.3', fontWeight: '700' }],
+        'card-title': ['13px', { lineHeight: '1.3', fontWeight: '700' }],
+        'title-md': ['13px', { lineHeight: '1.3', fontWeight: '700' }],
+        'body-md': ['12px', { lineHeight: '1.4', fontWeight: '500' }],
+        'body-sm': ['11px', { lineHeight: '1.3', fontWeight: '500' }],
+        'caption': ['11px', { lineHeight: '1.3', fontWeight: '500' }],
+        'label-lg': ['12px', { lineHeight: '1.2', fontWeight: '700' }],
+        'label-md': ['11px', { lineHeight: '1.2', fontWeight: '700' }],
+        'label-sm': ['10px', { lineHeight: '1.1', fontWeight: '700' }],
+        'badge': ['10px', { lineHeight: '1.1', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col relative pb-24">
+
+    <!-- Header App Bar -->
+    <header class="bg-gradient-to-r from-shu-start to-shu-end text-light-on-primary px-lg pt-lg pb-lg shadow-sm">
+      <div class="flex items-center justify-between gap-sm">
+        <div>
+          <h1 class="font-headline text-screen-title leading-none" data-design-text-token="screen-title">Smart-SHU</h1>
+          <p class="font-body text-caption text-aqua-mint mt-xs" data-design-text-token="caption">Buku Transparansi Anggota</p>
+        </div>
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-xs px-sm py-xs rounded-pill bg-light-secondary text-light-on-secondary font-badge text-badge shrink-0">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+          <span data-design-text-token="badge">Real-Time</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-lg pt-lg flex flex-col gap-md">
+
+      <!-- Smart-SHU Hero Card -->
+      <section aria-label="Estimasi SHU Tahun Berjalan">
+        <div class="bg-gradient-to-br from-shu-start to-shu-end text-light-on-primary rounded-md p-lg shadow-md flex flex-col gap-md">
+          <div class="flex flex-col gap-xs">
+            <span class="font-badge text-badge tracking-wider uppercase text-light-secondary" data-design-text-token="badge">ESTIMASI SHU TAHUN BERJALAN</span>
+            <p class="font-display text-display-kpi tabular-nums" data-design-text-token="display-kpi">Rp 1.845.000</p>
+          </div>
+          <div class="pt-md border-t border-white/20 flex items-center justify-between gap-sm">
+            <div class="flex flex-col">
+              <span class="font-caption text-caption text-aqua-mint" data-design-text-token="caption">Poin Jasa Usaha</span>
+              <span class="font-label text-label-lg tabular-nums" data-design-text-token="label-lg">2.480 pts</span>
+            </div>
+            <div class="h-6 w-px bg-white/20" aria-hidden="true"></div>
+            <div class="flex flex-col text-right">
+              <span class="font-caption text-caption text-aqua-mint" data-design-text-token="caption">Simpanan Wajib</span>
+              <span class="font-label text-label-lg tabular-nums" data-design-text-token="label-lg">Rp 300 rb</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Kartu Alokasi Surplus RAT -->
+      <section aria-label="Alokasi Surplus RAT">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container border border-light-outline rounded-card p-lg shadow-sm flex flex-col gap-md">
+          <header class="flex items-center justify-between gap-sm">
+            <h2 class="font-title text-section-title text-light-on-surface-container" data-design-text-token="section-title">Alokasi Surplus RAT</h2>
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-sm py-xs rounded-pill bg-status-success-bg text-status-success-fg font-badge text-badge shrink-0">
+              <span data-design-text-token="badge">RAT Sah</span>
+            </span>
+          </header>
+
+          <!-- Surplus Stacked Bar -->
+          <div class="w-full h-3 rounded-pill overflow-hidden flex gap-0.5" role="img" aria-label="Alokasi surplus: 40% SHU Anggota, 30% KOPMA Micro-Hub, 30% Pengembangan Teknologi">
+            <div class="bg-slate-primary h-full" style="width: 40%"></div>
+            <div class="bg-surplus-kopma h-full" style="width: 30%"></div>
+            <div class="bg-surplus-tech h-full" style="width: 30%"></div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-sm pt-xs">
+            <div class="flex items-center gap-xs">
+              <span class="w-2.5 h-2.5 rounded-pill bg-slate-primary shrink-0"></span>
+              <span class="font-caption text-caption text-light-on-surface-variant tabular-nums" data-design-text-token="caption">40% SHU</span>
+            </div>
+            <div class="flex items-center gap-xs">
+              <span class="w-2.5 h-2.5 rounded-pill bg-surplus-kopma shrink-0"></span>
+              <span class="font-caption text-caption text-light-on-surface-variant tabular-nums" data-design-text-token="caption">30% KOPMA</span>
+            </div>
+            <div class="flex items-center gap-xs">
+              <span class="w-2.5 h-2.5 rounded-pill bg-surplus-tech shrink-0"></span>
+              <span class="font-caption text-caption text-light-on-surface-variant tabular-nums" data-design-text-token="caption">30% Tech</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Kartu Riwayat Partisipasi Otomatis -->
+      <section aria-label="Riwayat Partisipasi Otomatis">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container border border-light-outline rounded-card p-lg shadow-sm flex flex-col gap-md">
+          <header class="flex items-center justify-between gap-sm">
+            <h2 class="font-title text-section-title text-light-on-surface-container" data-design-text-token="section-title">Riwayat Partisipasi Otomatis</h2>
+            <span class="font-caption text-caption text-light-on-surface-variant" data-design-text-token="caption">Audit Log</span>
+          </header>
+
+          <ul class="flex flex-col divide-y divide-light-outline">
+            <li class="py-sm flex items-center justify-between gap-sm">
+              <div>
+                <p class="font-title text-card-title text-light-on-surface" data-design-text-token="card-title">Pool #201 • Telur 15kg</p>
+                <p class="font-caption text-caption text-light-on-surface-variant" data-design-text-token="caption">Hemat Rp 55.500 vs pasar</p>
+              </div>
+              <span class="font-label text-label-lg text-light-primary tabular-nums shrink-0" data-design-text-token="label-lg">+45 pts</span>
+            </li>
+
+            <li class="py-sm flex items-center justify-between gap-sm">
+              <div>
+                <p class="font-title text-card-title text-light-on-surface" data-design-text-token="card-title">Pool #198 • Beras 50kg</p>
+                <p class="font-caption text-caption text-light-on-surface-variant" data-design-text-token="caption">Hemat Rp 105.000 vs pasar</p>
+              </div>
+              <span class="font-label text-label-lg text-light-primary tabular-nums shrink-0" data-design-text-token="label-lg">+72 pts</span>
+            </li>
+
+            <li class="py-sm flex items-center justify-between gap-sm">
+              <div>
+                <p class="font-title text-card-title text-light-on-surface" data-design-text-token="card-title">Retur Crate #CR-088</p>
+                <p class="font-caption text-caption text-light-on-surface-variant" data-design-text-token="caption">Bonus sirkular tepat waktu</p>
+              </div>
+              <span class="font-label text-label-lg text-light-primary tabular-nums shrink-0" data-design-text-token="label-lg">+10 pts</span>
+            </li>
+
+            <li class="pt-sm">
+              <button type="button" onclick="document.getElementById(&#39;rat-modal&#39;).classList.remove(&#39;hidden&#39;)" class="w-full min-h-[44px] flex items-center justify-between gap-sm text-left hover:bg-light-surface-container-low rounded-inner px-sm py-xs transition-colors duration-state-change">
+                <div>
+                  <p class="font-title text-card-title text-light-on-surface" data-design-text-token="card-title">RAT Digital Q4 2026</p>
+                  <p class="font-caption text-caption text-light-on-surface-variant" data-design-text-token="caption">Ketuk untuk detail voting 1 Anggota = 1 Suara</p>
+                </div>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-sm py-xs rounded-pill bg-status-success-bg text-status-success-fg font-badge text-badge shrink-0">
+                  <span data-design-text-token="badge">Sah</span>
+                </span>
+              </button>
+            </li>
+          </ul>
+        </article>
+      </section>
+    </main>
+
+    <!-- Modal Voting RAT Digital -->
+    <div id="rat-modal" class="hidden fixed inset-0 bg-navy-deep/60 z-50 flex items-center justify-center p-lg">
+      <div class="w-full max-w-[358px] bg-light-surface-container rounded-card p-lg shadow-xl flex flex-col gap-md">
+        <div class="flex items-start justify-between gap-sm">
+          <div>
+            <h3 class="font-title text-section-title text-light-on-surface" data-design-text-token="section-title">RAT Digital Q4 2026</h3>
+            <p class="font-caption text-caption text-light-on-surface-variant" data-design-text-token="caption">Prinsip 1 Anggota = 1 Suara</p>
+          </div>
+          <button type="button" onclick="document.getElementById(&#39;rat-modal&#39;).classList.add(&#39;hidden&#39;)" aria-label="Tutup modal" class="min-h-[44px] min-w-[44px] flex items-center justify-center text-light-on-surface-variant">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18"></path><path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+          Usulan disahkan: Alokasi surplus bersih tahun buku 2026 ditetapkan 40% SHU Anggota, 30% KOPMA Micro-Hub, dan 30% Pengembangan Teknologi.
+        </p>
+        <div class="bg-light-tertiary border border-ai-border rounded-inner p-md flex items-center justify-between">
+          <span class="font-label text-label-md text-light-on-tertiary" data-design-text-token="label-md">Status Suara #014</span>
+          <span class="font-badge text-badge px-sm py-xs rounded-pill bg-status-success-bg text-status-success-fg" data-design-text-token="badge">Tercatat Sah</span>
+        </div>
+        <button type="button" onclick="document.getElementById(&#39;rat-modal&#39;).classList.add(&#39;hidden&#39;)" class="w-full min-h-[44px] bg-light-primary text-light-on-primary rounded-sm font-label text-label-lg">
+          <span data-design-text-token="label-lg">Tutup Ringkasan</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation Bar (4 Tab) -->
+    <nav aria-label="Navigasi Utama" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-light-surface-container border-t border-light-outline z-40">
+      <ul class="grid grid-cols-4 h-16 items-center">
+        <li>
+          <a href="../beranda-umkm/BerandaUmkm.html" class="min-h-[44px] flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"></path><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"></path><path d="M2 7h20"></path><path d="M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7"></path>
+            </svg>
+            <span class="font-badge text-badge" data-design-text-token="badge">Pool</span>
+          </a>
+        </li>
+        <li>
+          <a href="../smart-shu/SmartShu.html" aria-current="page" class="min-h-[44px] flex flex-col items-center justify-center gap-xs text-light-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path>
+            </svg>
+            <span class="font-badge text-badge" data-design-text-token="badge">SHU</span>
+          </a>
+        </li>
+        <li>
+          <a href="../kopma-hub/KopmaHub.html" class="min-h-[44px] flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="5" height="5" x="3" y="3" rx="1"></rect><rect width="5" height="5" x="16" y="3" rx="1"></rect><rect width="5" height="5" x="3" y="16" rx="1"></rect><path d="M21 16h-3a2 2 0 0 0-2 2v3"></path><path d="M21 21v.01"></path><path d="M12 7v3a2 2 0 0 1-2 2H7"></path><path d="M3 12h.01"></path><path d="M12 3h.01"></path><path d="M12 16v.01"></path><path d="M16 12h1"></path><path d="M21 12v.01"></path><path d="M12 21v-1"></path>
+            </svg>
+            <span class="font-badge text-badge" data-design-text-token="badge">Crate</span>
+          </a>
+        </li>
+        <li>
+          <a href="../profil/Profil.html" class="min-h-[44px] flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span class="font-badge text-badge" data-design-text-token="badge">Profil</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,333 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda UMKM — KOPOOL</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3ad24404071604ed===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-deep': '#1F3342',
+        'slate-primary': '#2A495E',
+        'slate-mid': '#5A7D91',
+        'slate-soft': '#8FAABA',
+        'steel-light': '#C3D6E2',
+        'aqua-mint': '#B9E4E7',
+        'aqua-tint': '#E6F5F6',
+        'surface-canvas': '#F4F8FB',
+        'surface-card': '#FFFFFF',
+        'border-subtle': '#DCE7EE',
+        'text-primary': '#1D3546',
+        'text-secondary': '#466175',
+        'text-muted': '#829CAE',
+        'status-success-bg': '#B9E4E7',
+        'status-success-fg': '#193344',
+        'status-info-bg': '#EDF6F8',
+        'quota-track': '#E2ECF2',
+        'quota-fill-start': '#3C6B82',
+        'quota-fill-end': '#63ABB2',
+        'ai-border': '#9AD3D8',
+        'shu-start': '#26465B',
+        'shu-end': '#3C6E80',
+        'appbar-end': '#4E748B',
+        'surplus-kopma': '#5B89A0',
+        'surplus-tech': '#9FD4D9',
+        'light-primary': '#2A495E',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#B9E4E7',
+        'light-on-secondary': '#193344',
+        'light-tertiary': '#E6F5F6',
+        'light-on-tertiary': '#1D3546',
+        'light-surface': '#F4F8FB',
+        'light-on-surface': '#1D3546',
+        'light-surface-container': '#FFFFFF',
+        'light-on-surface-container': '#1D3546',
+        'light-surface-container-low': '#EDF6F8',
+        'light-on-surface-variant': '#466175',
+        'light-outline': '#DCE7EE',
+        'light-outline-variant': '#829CAE',
+        'light-success': '#193344',
+        'light-on-success': '#FFFFFF',
+        'light-error': '#B3261E',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'inner': '8px',
+        'md': '10px',
+        'card': '12px',
+        'lg': '12px',
+        'device': '20px',
+        'full': '9999px',
+        'pill': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'caption': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'badge': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-kpi': ['26px', { lineHeight: '1.15', fontWeight: '800' }],
+        'headline-lg': ['26px', { lineHeight: '1.15', fontWeight: '800' }],
+        'screen-title': ['18px', { lineHeight: '1.2', fontWeight: '800' }],
+        'headline-md': ['18px', { lineHeight: '1.2', fontWeight: '800' }],
+        'section-title': ['14px', { lineHeight: '1.3', fontWeight: '700' }],
+        'title-lg': ['14px', { lineHeight: '1.3', fontWeight: '700' }],
+        'card-title': ['13px', { lineHeight: '1.3', fontWeight: '700' }],
+        'title-md': ['13px', { lineHeight: '1.3', fontWeight: '700' }],
+        'body-md': ['12px', { lineHeight: '1.4', fontWeight: '500' }],
+        'body-sm': ['11px', { lineHeight: '1.3', fontWeight: '500' }],
+        'caption': ['11px', { lineHeight: '1.3', fontWeight: '500' }],
+        'label-lg': ['12px', { lineHeight: '1.2', fontWeight: '700' }],
+        'label-md': ['11px', { lineHeight: '1.2', fontWeight: '700' }],
+        'label-sm': ['10px', { lineHeight: '1.1', fontWeight: '700' }],
+        'badge': ['10px', { lineHeight: '1.1', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col relative pb-24">
+
+    <!-- Top Header & Search (Reference-Inspired) -->
+    <header class="bg-light-surface-container border-b border-light-outline px-lg pt-lg pb-md flex flex-col gap-md">
+      <div class="flex items-center justify-between gap-sm">
+        <div class="flex items-center gap-sm">
+          <svg width="34" height="34" viewBox="0 0 64 64" fill="none" aria-hidden="true" class="shrink-0">
+            <rect width="64" height="64" rx="16" fill="#2A495E"></rect>
+            <path d="M22 36C15.5 36 12 31 12 25.5C12 20 16.5 16 22 16C27.5 16 31 20.5 34 26L26 36H22Z" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M42 36C48.5 36 52 31 52 25.5C52 20 47.5 16 42 16C36.5 16 33 20.5 30 26L38 36H42Z" stroke="#B9E4E7" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M32 24C25.5 32 22 36.5 22 41.5C22 47 26.5 51 32 51C37.5 51 42 47 42 41.5C42 36.5 38.5 32 32 24Z" stroke="#FFFFFF" stroke-width="4.2" stroke-linejoin="round"></path>
+            <circle cx="32" cy="41.5" r="5.5" fill="#B9E4E7"></circle>
+          </svg>
+          <div>
+            <p class="font-caption text-caption text-light-on-surface-variant" data-design-text-token="caption">Halo, Warung Bu Sari</p>
+            <h1 class="font-headline text-screen-title text-navy-deep leading-tight" data-design-text-token="screen-title">KOPOOL Ring-1</h1>
+          </div>
+        </div>
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-sm py-xs rounded-pill bg-status-success-bg text-status-success-fg font-badge text-badge tabular-nums shrink-0">
+          <span data-design-text-token="badge">Hemat Rp 1,42 Jt</span>
+        </span>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="flex items-center gap-sm">
+        <div class="flex-1 flex items-center gap-sm bg-light-surface border border-light-outline rounded-inner px-md min-h-[44px]">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-light-on-surface-variant shrink-0" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input type="search" aria-label="Cari komoditas pool" placeholder="Cari telur, beras, minyak..." class="w-full bg-transparent border-0 p-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+        </div>
+        <a href="../checkout-qris/CheckoutQris.html" aria-label="Buka keranjang pool" class="min-h-[44px] min-w-[44px] bg-light-primary text-light-on-primary rounded-inner flex items-center justify-center relative shrink-0">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="8" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path>
+          </svg>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-lg pt-lg flex flex-col gap-lg">
+
+      <!-- Featured AI Smart Restock Banner Card (Reference Hero Banner) -->
+      <section aria-label="Rekomendasi AI Smart Restock">
+        <div class="bg-gradient-to-r from-slate-primary to-appbar-end text-light-on-primary rounded-card p-md shadow-md flex items-center gap-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCs7aU5XjeKQnVF7-DZboBU6ebwY9bLMLR7dYkiRCLyVszOt263vr2W6247Q_WmS4WdSHwHLlvNpNzHPw9yKr64UgPtxD0jJlH-3sbuZL1Mv096UdvJRJ9zok5H42fN85_1EOenWduqDh8ihFd-X4FlaUa38pWZgRpqVMR53QSt56a-yK9nBH19Sh8akxA2zFOHk7u4X5fU6Y2w2nLHttEquOu6Vf3FGsFmjxRTc5rYKkdmdbYvCS8Z" alt="Telur Ayam Ras Segar Pool #204" class="w-20 h-20 rounded-inner object-cover shrink-0 border border-white/20" data-stitch-original-src="938f2eeb1ac0d040===../../images/commodity_eggs.jpg">
+          <div class="flex-1 flex flex-col gap-xs">
+            <div class="flex items-center gap-xs text-aqua-mint">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline>
+              </svg>
+              <span class="font-badge text-badge uppercase tracking-wide" data-design-text-token="badge">AI Smart Restock</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-primary text-pretty" data-design-text-token="body-sm">
+              Stok telur &amp; beras diprediksi habis besok sore. Tutup <span class="tabular-nums">16.00 WIB</span>.
+            </p>
+            <div class="pt-xs">
+              <a href="../checkout-qris/CheckoutQris.html" class="inline-flex items-center px-md py-xs bg-light-secondary text-light-on-secondary rounded-pill font-label text-label-md hover:bg-aqua-tint transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Gabung Pool #204</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Horizontal Categories Strip (Reference Categories Row) -->
+      <section aria-label="Kategori Komoditas">
+        <div class="flex items-center justify-between mb-sm">
+          <h2 class="font-title text-section-title text-light-on-surface" data-design-text-token="section-title">Kategori Komoditas</h2>
+          <span class="font-caption text-caption text-light-primary" data-design-text-token="caption">4 Aktif</span>
+        </div>
+        <div class="grid grid-cols-4 gap-sm">
+          <button type="button" class="flex flex-col items-center gap-xs bg-light-surface-container border border-light-primary rounded-inner p-xs">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCs7aU5XjeKQnVF7-DZboBU6ebwY9bLMLR7dYkiRCLyVszOt263vr2W6247Q_WmS4WdSHwHLlvNpNzHPw9yKr64UgPtxD0jJlH-3sbuZL1Mv096UdvJRJ9zok5H42fN85_1EOenWduqDh8ihFd-X4FlaUa38pWZgRpqVMR53QSt56a-yK9nBH19Sh8akxA2zFOHk7u4X5fU6Y2w2nLHttEquOu6Vf3FGsFmjxRTc5rYKkdmdbYvCS8Z" alt="Telur" class="w-12 h-12 rounded-sm object-cover" data-stitch-original-src="938f2eeb1ac0d040===../../images/commodity_eggs.jpg">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Telur</span>
+          </button>
+          <button type="button" class="flex flex-col items-center gap-xs bg-light-surface-container border border-light-outline rounded-inner p-xs hover:border-light-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBXaVFCrdEfq96UAU4X5_nMv5VwM6TbXUgkjxyEpSv1OgIZNtS6FQk6-hmZeDud2XqDw1kbshCUoIsxg165ErdZ5r4GCvVAVMn1DvsLEdcoK5Z0W-HhNBsOj7WSm3bMy-ehXYZ1hh2ITYaOPnH3Gm54MfkRjceE34--fF08Da62Prx7Pbf136VM7toEBdkDpa_tnpBAUcQ_jX2ls4_DMaDmtK32a1_PjUAF22xUKExWu1x5UquRThI" alt="Beras" class="w-12 h-12 rounded-sm object-cover" data-stitch-original-src="d95fe438ac6d78b6===../../images/commodity_rice.jpg">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Beras</span>
+          </button>
+          <button type="button" class="flex flex-col items-center gap-xs bg-light-surface-container border border-light-outline rounded-inner p-xs hover:border-light-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAd-cZ-8pc5dpEC2ePzQUjj_vhbLtpcUcaEWg817Iy1Kk8GayxBLowUnQCtExBnFJqjOZQIluP4VMdYpdn5DbsSpDg09NUpSvKkgmnF44fgNWHK7Z97WZKgfuy-dIb2EZ86G3LpXFIkHdXIbMI0zc-xTA1SPNxT-o3hlyguU6KvvmQSOuU1YsTk-VTgFgvkm_wNvNYph2Z56aALxu-uQO7GDzljWOmFsj15ExnogrL38EGdJBzL" alt="Minyak" class="w-12 h-12 rounded-sm object-cover" data-stitch-original-src="15f7f6b1562851a0===../../images/commodity_oil.jpg">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Minyak</span>
+          </button>
+          <button type="button" class="flex flex-col items-center gap-xs bg-light-surface-container border border-light-outline rounded-inner p-xs hover:border-light-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAXUKzjiZ8SEPn4EhQt5HXnCFbnOAIcEsDsKR3hFPSRfmizCDlRkUGWsR3jD_AM3FfqMPIESzfUmToBn5TRNSaHJIJcQjN03VMfsx7zuuatklwyHUSyYx4KfyLI6oXFnhITkrrZdYAUM7dkvJh5UrOiRgPkd9gM6lg78HICs4-x7d53zfyM9cT2gBCsHFGoT-ipZKbf--NpTz17eWwymKBP7nvq6j7RJHkAAxA6HU8u7m_h9qjIFx_4WMpF" alt="Sayur" class="w-12 h-12 rounded-sm object-cover" data-stitch-original-src="725311049b24cfae===../../images/commodity_veggies.jpg">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Sayur</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Commodity Pool Cards (Reference Thumbnail + Info + Action Layout) -->
+      <section aria-label="Katalog Pool Harian" class="flex flex-col gap-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-section-title text-light-on-surface" data-design-text-token="section-title">Katalog Pool Harian</h2>
+          <span class="font-caption text-caption text-light-on-surface-variant tabular-nums" data-design-text-token="caption">Tutup 16.00 WIB</span>
+        </div>
+
+        <!-- Card 1: Telur Ayam Ras -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container border border-light-outline rounded-card p-md shadow-sm flex gap-md items-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCs7aU5XjeKQnVF7-DZboBU6ebwY9bLMLR7dYkiRCLyVszOt263vr2W6247Q_WmS4WdSHwHLlvNpNzHPw9yKr64UgPtxD0jJlH-3sbuZL1Mv096UdvJRJ9zok5H42fN85_1EOenWduqDh8ihFd-X4FlaUa38pWZgRpqVMR53QSt56a-yK9nBH19Sh8akxA2zFOHk7u4X5fU6Y2w2nLHttEquOu6Vf3FGsFmjxRTc5rYKkdmdbYvCS8Z" alt="Telur Ayam Ras Segar" class="w-20 h-20 rounded-inner object-cover shrink-0" data-stitch-original-src="938f2eeb1ac0d040===../../images/commodity_eggs.jpg">
+          <div class="flex-1 flex flex-col gap-xs min-w-0">
+            <div class="flex items-start justify-between gap-xs">
+              <h3 class="font-title text-card-title text-light-on-surface-container" data-design-text-token="card-title">Telur Ayam Ras</h3>
+              <span class="inline-flex items-center px-sm py-xs rounded-pill bg-status-success-bg text-status-success-fg font-badge text-badge tabular-nums shrink-0" data-design-text-token="badge">-13%</span>
+            </div>
+            <p class="font-caption text-caption text-light-on-surface-variant" data-design-text-token="caption">Koperasi Peternak Blitar</p>
+            <div class="w-full h-1.5 bg-quota-track rounded-pill overflow-hidden">
+              <div class="h-full bg-gradient-to-r from-quota-fill-start to-quota-fill-end rounded-pill" style="width: 84%"></div>
+            </div>
+            <div class="flex items-center justify-between gap-sm pt-xs">
+              <div class="flex items-baseline gap-xs">
+                <span class="font-title text-card-title text-light-on-surface tabular-nums" data-design-text-token="card-title">Rp 24.800</span>
+                <span class="font-caption text-caption text-light-on-surface-variant line-through tabular-nums" data-design-text-token="caption">28.500</span>
+              </div>
+              <a href="../checkout-qris/CheckoutQris.html" class="min-h-[44px] px-md bg-light-primary text-light-on-primary rounded-sm font-label text-label-md inline-flex items-center justify-center hover:bg-navy-deep transition-colors duration-state-change shrink-0">
+                <span data-design-text-token="label-md">+ Pool</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Beras Medium Premium -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container border border-light-outline rounded-card p-md shadow-sm flex gap-md items-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBXaVFCrdEfq96UAU4X5_nMv5VwM6TbXUgkjxyEpSv1OgIZNtS6FQk6-hmZeDud2XqDw1kbshCUoIsxg165ErdZ5r4GCvVAVMn1DvsLEdcoK5Z0W-HhNBsOj7WSm3bMy-ehXYZ1hh2ITYaOPnH3Gm54MfkRjceE34--fF08Da62Prx7Pbf136VM7toEBdkDpa_tnpBAUcQ_jX2ls4_DMaDmtK32a1_PjUAF22xUKExWu1x5UquRThI" alt="Beras Medium Premium" class="w-20 h-20 rounded-inner object-cover shrink-0" data-stitch-original-src="d95fe438ac6d78b6===../../images/commodity_rice.jpg">
+          <div class="flex-1 flex flex-col gap-xs min-w-0">
+            <div class="flex items-start justify-between gap-xs">
+              <h3 class="font-title text-card-title text-light-on-surface-container" data-design-text-token="card-title">Beras Medium</h3>
+              <span class="inline-flex items-center px-sm py-xs rounded-pill bg-status-success-bg text-status-success-fg font-badge text-badge tabular-nums shrink-0" data-design-text-token="badge">-15%</span>
+            </div>
+            <p class="font-caption text-caption text-light-on-surface-variant" data-design-text-token="caption">KUD Tani Makmur Kediri</p>
+            <div class="w-full h-1.5 bg-quota-track rounded-pill overflow-hidden">
+              <div class="h-full bg-gradient-to-r from-quota-fill-start to-quota-fill-end rounded-pill" style="width: 86%"></div>
+            </div>
+            <div class="flex items-center justify-between gap-sm pt-xs">
+              <div class="flex items-baseline gap-xs">
+                <span class="font-title text-card-title text-light-on-surface tabular-nums" data-design-text-token="card-title">Rp 11.900</span>
+                <span class="font-caption text-caption text-light-on-surface-variant line-through tabular-nums" data-design-text-token="caption">14.000</span>
+              </div>
+              <a href="../checkout-qris/CheckoutQris.html" class="min-h-[44px] px-md bg-light-primary text-light-on-primary rounded-sm font-label text-label-md inline-flex items-center justify-center hover:bg-navy-deep transition-colors duration-state-change shrink-0">
+                <span data-design-text-token="label-md">+ Pool</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: Minyak Goreng 18L (Terkunci) -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container border border-light-outline rounded-card p-md shadow-sm flex gap-md items-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAd-cZ-8pc5dpEC2ePzQUjj_vhbLtpcUcaEWg817Iy1Kk8GayxBLowUnQCtExBnFJqjOZQIluP4VMdYpdn5DbsSpDg09NUpSvKkgmnF44fgNWHK7Z97WZKgfuy-dIb2EZ86G3LpXFIkHdXIbMI0zc-xTA1SPNxT-o3hlyguU6KvvmQSOuU1YsTk-VTgFgvkm_wNvNYph2Z56aALxu-uQO7GDzljWOmFsj15ExnogrL38EGdJBzL" alt="Minyak Goreng Kemasan 18L" class="w-20 h-20 rounded-inner object-cover shrink-0" data-stitch-original-src="15f7f6b1562851a0===../../images/commodity_oil.jpg">
+          <div class="flex-1 flex flex-col gap-xs min-w-0">
+            <div class="flex items-start justify-between gap-xs">
+              <h3 class="font-title text-card-title text-light-on-surface-container" data-design-text-token="card-title">Minyak Goreng 18L</h3>
+              <span class="inline-flex items-center px-sm py-xs rounded-pill bg-status-success-bg text-status-success-fg font-badge text-badge tabular-nums shrink-0" data-design-text-token="badge">-12%</span>
+            </div>
+            <p class="font-caption text-caption text-light-on-surface-variant" data-design-text-token="caption">Tiba besok 06.30 WIB</p>
+            <div class="w-full h-1.5 bg-quota-track rounded-pill overflow-hidden">
+              <div class="h-full bg-gradient-to-r from-quota-fill-start to-quota-fill-end rounded-pill" style="width: 100%"></div>
+            </div>
+            <div class="flex items-center justify-between gap-sm pt-xs">
+              <div class="flex items-baseline gap-xs">
+                <span class="font-title text-card-title text-light-on-surface tabular-nums" data-design-text-token="card-title">Rp 264.000</span>
+              </div>
+              <button type="button" disabled class="min-h-[44px] px-md bg-quota-track text-light-on-surface-variant rounded-sm font-label text-label-md inline-flex items-center justify-center cursor-not-allowed shrink-0">
+                <span data-design-text-token="label-md">Terkunci</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation Bar (4 Tab) -->
+    <nav aria-label="Navigasi Utama" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-light-surface-container border-t border-light-outline z-40">
+      <ul class="grid grid-cols-4 h-16 items-center">
+        <li>
+          <a href="../beranda-umkm/BerandaUmkm.html" aria-current="page" class="min-h-[44px] flex flex-col items-center justify-center gap-xs text-light-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"></path><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"></path><path d="M2 7h20"></path>
+            </svg>
+            <span class="font-badge text-badge" data-design-text-token="badge">Pool</span>
+          </a>
+        </li>
+        <li>
+          <a href="../smart-shu/SmartShu.html" class="min-h-[44px] flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path>
+            </svg>
+            <span class="font-badge text-badge" data-design-text-token="badge">SHU</span>
+          </a>
+        </li>
+        <li>
+          <a href="../kopma-hub/KopmaHub.html" class="min-h-[44px] flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="5" height="5" x="3" y="3" rx="1"></rect><rect width="5" height="5" x="16" y="3" rx="1"></rect><rect width="5" height="5" x="3" y="16" rx="1"></rect><path d="M21 16h-3a2 2 0 0 0-2 2v3"></path><path d="M12 7v3a2 2 0 0 1-2 2H7"></path>
+            </svg>
+            <span class="font-badge text-badge" data-design-text-token="badge">Crate</span>
+          </a>
+        </li>
+        <li>
+          <a href="../profil/Profil.html" class="min-h-[44px] flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span class="font-badge text-badge" data-design-text-token="badge">Profil</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+
+</body></html>

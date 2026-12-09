@@ -1,0 +1,193 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login &amp; Verifikasi OTP — KOPOOL</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3ad24404071604ed===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-deep': '#1F3342',
+        'slate-primary': '#2A495E',
+        'slate-mid': '#5A7D91',
+        'slate-soft': '#8FAABA',
+        'steel-light': '#C3D6E2',
+        'aqua-mint': '#B9E4E7',
+        'aqua-tint': '#E6F5F6',
+        'surface-canvas': '#F4F8FB',
+        'surface-card': '#FFFFFF',
+        'border-subtle': '#DCE7EE',
+        'text-primary': '#1D3546',
+        'text-secondary': '#466175',
+        'text-muted': '#829CAE',
+        'status-success-bg': '#B9E4E7',
+        'status-success-fg': '#193344',
+        'status-info-bg': '#EDF6F8',
+        'quota-track': '#E2ECF2',
+        'quota-fill-start': '#3C6B82',
+        'quota-fill-end': '#63ABB2',
+        'ai-border': '#9AD3D8',
+        'shu-start': '#26465B',
+        'shu-end': '#3C6E80',
+        'appbar-end': '#4E748B',
+        'surplus-kopma': '#5B89A0',
+        'surplus-tech': '#9FD4D9',
+        'light-primary': '#2A495E',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#B9E4E7',
+        'light-on-secondary': '#193344',
+        'light-tertiary': '#E6F5F6',
+        'light-on-tertiary': '#1D3546',
+        'light-surface': '#F4F8FB',
+        'light-on-surface': '#1D3546',
+        'light-surface-container': '#FFFFFF',
+        'light-on-surface-container': '#1D3546',
+        'light-surface-container-low': '#EDF6F8',
+        'light-on-surface-variant': '#466175',
+        'light-outline': '#DCE7EE',
+        'light-outline-variant': '#829CAE',
+        'light-success': '#193344',
+        'light-on-success': '#FFFFFF',
+        'light-error': '#B3261E',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'inner': '8px',
+        'md': '10px',
+        'card': '12px',
+        'lg': '12px',
+        'device': '20px',
+        'full': '9999px',
+        'pill': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'caption': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'badge': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-kpi': ['26px', { lineHeight: '1.15', fontWeight: '800' }],
+        'headline-lg': ['26px', { lineHeight: '1.15', fontWeight: '800' }],
+        'screen-title': ['18px', { lineHeight: '1.2', fontWeight: '800' }],
+        'headline-md': ['18px', { lineHeight: '1.2', fontWeight: '800' }],
+        'section-title': ['14px', { lineHeight: '1.3', fontWeight: '700' }],
+        'title-lg': ['14px', { lineHeight: '1.3', fontWeight: '700' }],
+        'card-title': ['13px', { lineHeight: '1.3', fontWeight: '700' }],
+        'title-md': ['13px', { lineHeight: '1.3', fontWeight: '700' }],
+        'body-md': ['12px', { lineHeight: '1.4', fontWeight: '500' }],
+        'body-sm': ['11px', { lineHeight: '1.3', fontWeight: '500' }],
+        'caption': ['11px', { lineHeight: '1.3', fontWeight: '500' }],
+        'label-lg': ['12px', { lineHeight: '1.2', fontWeight: '700' }],
+        'label-md': ['11px', { lineHeight: '1.2', fontWeight: '700' }],
+        'label-sm': ['10px', { lineHeight: '1.1', fontWeight: '700' }],
+        'badge': ['10px', { lineHeight: '1.1', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col px-lg py-xl justify-between">
+
+    <main class="flex flex-col gap-lg">
+      <!-- Brand Header -->
+      <header class="flex flex-col items-center text-center gap-sm pt-md">
+        <svg width="56" height="56" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#2A495E"></rect>
+          <path d="M22 36C15.5 36 12 31 12 25.5C12 20 16.5 16 22 16C27.5 16 31 20.5 34 26L26 36H22Z" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M42 36C48.5 36 52 31 52 25.5C52 20 47.5 16 42 16C36.5 16 33 20.5 30 26L38 36H42Z" stroke="#B9E4E7" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M32 24C25.5 32 22 36.5 22 41.5C22 47 26.5 51 32 51C37.5 51 42 47 42 41.5C42 36.5 38.5 32 32 24Z" stroke="#FFFFFF" stroke-width="4.2" stroke-linejoin="round"></path>
+          <circle cx="32" cy="41.5" r="5.5" fill="#B9E4E7"></circle>
+        </svg>
+        <div>
+          <h1 class="font-headline text-screen-title text-navy-deep" data-design-text-token="screen-title">Masuk Anggota KOPOOL</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-xs" data-design-text-token="body-md">Verifikasi nomor WhatsApp untuk akses koperasi</p>
+        </div>
+      </header>
+
+      <!-- Phone & OTP Card -->
+      <section aria-label="Formulir Nomor HP dan OTP" class="bg-light-surface-container border border-light-outline rounded-card p-lg shadow-sm flex flex-col gap-md">
+        <div class="flex flex-col gap-xs">
+          <label for="phone" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Nomor WhatsApp</label>
+          <input id="phone" type="tel" value="0812-3456-7890" class="w-full min-h-[44px] rounded-inner border-light-outline bg-light-surface font-body text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-light-primary">
+        </div>
+
+        <div class="flex flex-col gap-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Kode OTP (4 Digit)</span>
+            <span class="font-caption text-caption text-light-primary tabular-nums" data-design-text-token="caption">Kirim ulang 00:45</span>
+          </div>
+          <div class="grid grid-cols-4 gap-sm">
+            <input type="text" aria-label="Digit OTP 1" value="4" maxlength="1" class="min-h-[44px] text-center rounded-inner border-light-primary bg-light-surface font-headline text-screen-title text-navy-deep tabular-nums">
+            <input type="text" aria-label="Digit OTP 2" value="8" maxlength="1" class="min-h-[44px] text-center rounded-inner border-light-primary bg-light-surface font-headline text-screen-title text-navy-deep tabular-nums">
+            <input type="text" aria-label="Digit OTP 3" value="2" maxlength="1" class="min-h-[44px] text-center rounded-inner border-light-primary bg-light-surface font-headline text-screen-title text-navy-deep tabular-nums">
+            <input type="text" aria-label="Digit OTP 4" value="9" maxlength="1" class="min-h-[44px] text-center rounded-inner border-light-primary bg-light-surface font-headline text-screen-title text-navy-deep tabular-nums">
+          </div>
+        </div>
+      </section>
+
+      <!-- Role Selection & Simpanan Info -->
+      <section aria-label="Pilihan Peran Anggota" class="flex flex-col gap-sm">
+        <h2 class="font-title text-section-title text-light-on-surface" data-design-text-token="section-title">Peran Anggota Koperasi</h2>
+        <div class="grid grid-cols-3 gap-sm">
+          <button type="button" class="min-h-[44px] p-sm rounded-inner bg-light-primary text-light-on-primary font-label text-label-md text-center">
+            <span data-design-text-token="label-md">UMKM Kuliner</span>
+          </button>
+          <a href="../kopma-hub/KopmaHub.html" class="min-h-[44px] p-sm rounded-inner bg-light-surface-container border border-light-outline text-light-on-surface font-label text-label-md inline-flex items-center justify-center text-center hover:border-light-primary">
+            <span data-design-text-token="label-md">KOPMA Hub</span>
+          </a>
+          <button type="button" class="min-h-[44px] p-sm rounded-inner bg-light-surface-container border border-light-outline text-light-on-surface font-label text-label-md text-center hover:border-light-primary">
+            <span data-design-text-token="label-md">Pemasok</span>
+          </button>
+        </div>
+
+        <div class="bg-light-tertiary border border-ai-border rounded-inner p-md mt-xs">
+          <p class="font-body text-body-sm text-light-on-tertiary tabular-nums" data-design-text-token="body-sm">
+            <strong class="font-label text-label-md">Ekuitas Anggota Baru:</strong> Simpanan Pokok Rp 50.000 (sekali) &amp; Simpanan Wajib Rp 25.000/bulan tercatat terpisah di buku ekuitas.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Submit CTA -->
+    <footer class="pt-lg flex flex-col gap-sm">
+      <a href="../beranda-umkm/BerandaUmkm.html" class="w-full min-h-[44px] bg-light-primary text-light-on-primary rounded-sm font-label text-label-lg inline-flex items-center justify-center hover:bg-navy-deep transition-colors duration-state-change">
+        <span data-design-text-token="label-lg">Verifikasi &amp; Masuk</span>
+      </a>
+    </footer>
+  </div>
+
+
+</body></html>

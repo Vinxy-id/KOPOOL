@@ -1,0 +1,216 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhatsApp Business Bot — KOPOOL</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3ad24404071604ed===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-deep': '#1F3342',
+        'slate-primary': '#2A495E',
+        'slate-mid': '#5A7D91',
+        'slate-soft': '#8FAABA',
+        'steel-light': '#C3D6E2',
+        'aqua-mint': '#B9E4E7',
+        'aqua-tint': '#E6F5F6',
+        'surface-canvas': '#F4F8FB',
+        'surface-card': '#FFFFFF',
+        'border-subtle': '#DCE7EE',
+        'text-primary': '#1D3546',
+        'text-secondary': '#466175',
+        'text-muted': '#829CAE',
+        'status-success-bg': '#B9E4E7',
+        'status-success-fg': '#193344',
+        'status-info-bg': '#EDF6F8',
+        'quota-track': '#E2ECF2',
+        'quota-fill-start': '#3C6B82',
+        'quota-fill-end': '#63ABB2',
+        'ai-border': '#9AD3D8',
+        'shu-start': '#26465B',
+        'shu-end': '#3C6E80',
+        'appbar-end': '#4E748B',
+        'surplus-kopma': '#5B89A0',
+        'surplus-tech': '#9FD4D9',
+        'light-primary': '#2A495E',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#B9E4E7',
+        'light-on-secondary': '#193344',
+        'light-tertiary': '#E6F5F6',
+        'light-on-tertiary': '#1D3546',
+        'light-surface': '#F4F8FB',
+        'light-on-surface': '#1D3546',
+        'light-surface-container': '#FFFFFF',
+        'light-on-surface-container': '#1D3546',
+        'light-surface-container-low': '#EDF6F8',
+        'light-on-surface-variant': '#466175',
+        'light-outline': '#DCE7EE',
+        'light-outline-variant': '#829CAE',
+        'light-success': '#193344',
+        'light-on-success': '#FFFFFF',
+        'light-error': '#B3261E',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'inner': '8px',
+        'md': '10px',
+        'card': '12px',
+        'lg': '12px',
+        'device': '20px',
+        'full': '9999px',
+        'pill': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'caption': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'badge': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-kpi': ['26px', { lineHeight: '1.15', fontWeight: '800' }],
+        'headline-lg': ['26px', { lineHeight: '1.15', fontWeight: '800' }],
+        'screen-title': ['18px', { lineHeight: '1.2', fontWeight: '800' }],
+        'headline-md': ['18px', { lineHeight: '1.2', fontWeight: '800' }],
+        'section-title': ['14px', { lineHeight: '1.3', fontWeight: '700' }],
+        'title-lg': ['14px', { lineHeight: '1.3', fontWeight: '700' }],
+        'card-title': ['13px', { lineHeight: '1.3', fontWeight: '700' }],
+        'title-md': ['13px', { lineHeight: '1.3', fontWeight: '700' }],
+        'body-md': ['12px', { lineHeight: '1.4', fontWeight: '500' }],
+        'body-sm': ['11px', { lineHeight: '1.3', fontWeight: '500' }],
+        'caption': ['11px', { lineHeight: '1.3', fontWeight: '500' }],
+        'label-lg': ['12px', { lineHeight: '1.2', fontWeight: '700' }],
+        'label-md': ['11px', { lineHeight: '1.2', fontWeight: '700' }],
+        'label-sm': ['10px', { lineHeight: '1.1', fontWeight: '700' }],
+        'badge': ['10px', { lineHeight: '1.1', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col relative pb-24">
+
+    <!-- Header WA Bot -->
+    <header class="bg-gradient-to-r from-slate-primary to-appbar-end text-light-on-primary px-lg py-md flex items-center justify-between gap-sm shadow-sm">
+      <div class="flex items-center gap-sm">
+        <a href="../beranda-umkm/BerandaUmkm.html" aria-label="Kembali ke Beranda" class="min-h-[44px] min-w-[44px] rounded-inner flex items-center justify-center text-light-on-primary hover:bg-navy-deep/40">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m15 18-6-6 6-6"></path>
+          </svg>
+        </a>
+        <svg width="36" height="36" viewBox="0 0 64 64" fill="none" aria-hidden="true" class="shrink-0">
+          <rect width="64" height="64" rx="16" fill="#1F3342"></rect>
+          <path d="M22 36C15.5 36 12 31 12 25.5C12 20 16.5 16 22 16C27.5 16 31 20.5 34 26L26 36H22Z" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M42 36C48.5 36 52 31 52 25.5C52 20 47.5 16 42 16C36.5 16 33 20.5 30 26L38 36H42Z" stroke="#B9E4E7" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M32 24C25.5 32 22 36.5 22 41.5C22 47 26.5 51 32 51C37.5 51 42 47 42 41.5C42 36.5 38.5 32 32 24Z" stroke="#FFFFFF" stroke-width="4.2" stroke-linejoin="round"></path>
+          <circle cx="32" cy="41.5" r="5.5" fill="#B9E4E7"></circle>
+        </svg>
+        <div>
+          <h1 class="font-title text-section-title leading-tight" data-design-text-token="section-title">KOPOOL WA Bot</h1>
+          <p class="font-caption text-caption text-aqua-mint" data-design-text-token="caption">Pemesanan 1-Klik • Aktif</p>
+        </div>
+      </div>
+      <span class="inline-flex items-center px-sm py-xs rounded-pill bg-status-success-bg text-status-success-fg font-badge text-badge shrink-0" data-design-text-token="badge">Resmi</span>
+    </header>
+
+    <!-- Chat Thread -->
+    <main class="flex-1 px-lg pt-lg flex flex-col gap-md">
+      <div class="flex justify-center">
+        <span class="px-md py-xs rounded-pill bg-light-surface-container border border-light-outline font-badge text-badge text-light-on-surface-variant" data-design-text-token="badge">Hari Ini • 14.12 WIB</span>
+      </div>
+
+      <!-- Outgoing UMKM Message 1 -->
+      <div class="flex justify-end">
+        <div class="bg-light-primary text-light-on-primary rounded-card rounded-br-sm px-md py-sm max-w-[80%] shadow-sm">
+          <p class="font-label text-label-lg" data-design-text-token="label-lg">POOL TELUR 15KG</p>
+          <p class="font-badge text-badge text-aqua-mint text-right mt-xs tabular-nums" data-design-text-token="badge">14.12</p>
+        </div>
+      </div>
+
+      <!-- Incoming Bot Reply 1 -->
+      <div class="flex justify-start">
+        <div class="bg-light-surface-container border border-light-outline rounded-card rounded-bl-sm p-md max-w-[88%] shadow-sm flex flex-col gap-xs">
+          <p class="font-title text-card-title text-navy-deep" data-design-text-token="card-title">Pool #204 — Telur Ayam Ras</p>
+          <p class="font-caption text-caption text-light-on-surface-variant" data-design-text-token="caption">Koperasi Peternak Blitar</p>
+          <div class="bg-light-surface rounded-inner p-sm border border-light-outline flex flex-col gap-xs mt-xs">
+            <p class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">
+              Qty: 15 kg × Rp 24.800 = <strong class="font-label text-label-lg">Rp 372.000</strong>
+            </p>
+            <p class="font-caption text-caption text-light-primary tabular-nums" data-design-text-token="caption">Hemat Rp 55.500 vs harga pasar</p>
+            <p class="font-caption text-caption text-light-on-surface-variant tabular-nums" data-design-text-token="caption">Estimasi Poin SHU: +45 pts • Antar: Besok 06.30 WIB (1 Reusable Crate QR)</p>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface mt-xs" data-design-text-token="body-sm">
+            Balas <strong class="font-label text-label-md">YA</strong> untuk terima kode QRIS pembayaran.
+          </p>
+        </div>
+      </div>
+
+      <!-- Outgoing UMKM Message 2 -->
+      <div class="flex justify-end">
+        <div class="bg-light-primary text-light-on-primary rounded-card rounded-br-sm px-md py-sm max-w-[80%] shadow-sm">
+          <p class="font-label text-label-lg" data-design-text-token="label-lg">YA</p>
+          <p class="font-badge text-badge text-aqua-mint text-right mt-xs tabular-nums" data-design-text-token="badge">14.13</p>
+        </div>
+      </div>
+
+      <!-- Incoming Bot Reply 2 (QRIS Link) -->
+      <div class="flex justify-start">
+        <div class="bg-light-tertiary border border-ai-border rounded-card rounded-bl-sm p-md max-w-[88%] shadow-sm flex flex-col gap-sm">
+          <div class="flex items-center justify-between gap-sm">
+            <p class="font-title text-card-title text-navy-deep" data-design-text-token="card-title">Tagihan QRIS Siap</p>
+            <span class="px-sm py-xs rounded-pill bg-status-success-bg text-status-success-fg font-badge text-badge" data-design-text-token="badge">Escrow</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-tertiary tabular-nums" data-design-text-token="body-sm">
+            Total Rp 372.000 untuk Pool #204. Dana aman di escrow hingga barang lolos QC 05.00 WIB.
+          </p>
+          <a href="../checkout-qris/CheckoutQris.html" class="min-h-[44px] px-md bg-light-primary text-light-on-primary rounded-sm font-label text-label-md inline-flex items-center justify-center hover:bg-navy-deep transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Buka Kode QRIS</span>
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <!-- Bottom Quick Command Bar -->
+    <footer class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-light-surface-container border-t border-light-outline px-lg py-sm z-40 flex items-center gap-sm">
+      <input type="text" aria-label="Ketik perintah WA Bot" placeholder="Ketik POOL BERAS 25KG..." class="flex-1 min-h-[44px] rounded-pill border-light-outline bg-light-surface px-md font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+      <button type="button" aria-label="Kirim pesan" class="min-h-[44px] min-w-[44px] rounded-pill bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m22 2-7 20-4-9-9-4Z"></path><path d="M22 2 11 13"></path>
+        </svg>
+      </button>
+    </footer>
+  </div>
+
+
+</body></html>
